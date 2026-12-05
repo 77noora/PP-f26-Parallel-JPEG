@@ -1,0 +1,45 @@
+image        : 8192 x 8192 (1048576 blocks), quality 75, runs 3
+entropy      : sequential (no restart markers)
+output       : 8842428 bytes (ratio 7.59)
+read PGM     :    49.662 ms
+DCT + Quant  :   440.095 ms ( 71.2%)
+Entropy      :   176.032 ms ( 28.5%)
+Header/pack  :     1.950 ms (  0.3%)
+encode total :   618.077 ms
+write JPEG   :     2.601 ms
+image        : 8192 x 8192 (1048576 blocks), quality 75, runs 3
+entropy      : sequential (no restart markers)
+output       : 8841485 bytes (ratio 7.59)
+read PGM     :    48.429 ms
+DCT + Quant  :    18.420 ms (  9.4%)
+Entropy      :   175.114 ms ( 89.6%)
+Header/pack  :     1.877 ms (  1.0%)
+encode total :   195.411 ms
+write JPEG   :     5.384 ms
+
+[CUDA dct_quantize breakdown, avg of 3 calls, warm-up excluded]
+  copy to pinned  (CPU):     2.969 ms
+  H2D             (GPU):     2.688 ms
+  kernel          (GPU):     1.024 ms
+  D2H             (GPU):     5.233 ms
+  copy from pinned(CPU):     6.459 ms
+  total                :    18.373 ms  (transfer + copies 94.4%)
+image        : 8192 x 8192 (1048576 blocks), quality 75, runs 3
+entropy      : restart interval 1024 blocks (1024 segments), 10 threads, dynamic schedule
+segment size : min 8481 / avg 8634 / max 8767 bytes (max/avg 1.02)
+output       : 8843731 bytes (ratio 7.59)
+read PGM     :    49.488 ms
+DCT + Quant  :    19.003 ms ( 42.5%)
+Entropy      :    23.677 ms ( 52.9%)
+Header/pack  :     2.061 ms (  4.6%)
+encode total :    44.740 ms
+write JPEG   :     2.557 ms
+
+[CUDA dct_quantize breakdown, avg of 3 calls, warm-up excluded]
+  copy to pinned  (CPU):     3.174 ms
+  H2D             (GPU):     2.686 ms
+  kernel          (GPU):     0.938 ms
+  D2H             (GPU):     5.122 ms
+  copy from pinned(CPU):     7.032 ms
+  total                :    18.952 ms  (transfer + copies 95.0%)
+decode OK  size=8192x8192  PSNR=34.06 dB

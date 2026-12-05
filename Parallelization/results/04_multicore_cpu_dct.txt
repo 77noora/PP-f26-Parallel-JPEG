@@ -1,0 +1,41 @@
+===== [M1] 2048 CPU sequential (reference) =====
+DCT + Quant  :    28.342 ms ( 70.9%)
+Entropy      :    11.555 ms ( 28.9%)
+encode total :    39.983 ms
+===== [M2] 2048 multi-core DCT + parallel entropy =====
+DCT + Quant  :     3.369 ms ( 66.3%)
+Entropy      :     1.540 ms ( 30.3%)
+encode total :     5.081 ms
+===== [M3] 2048 multi-core DCT + sequential entropy =====
+DCT + Quant  :     3.493 ms ( 19.6%)
+Entropy      :    14.222 ms ( 79.8%)
+encode total :    17.821 ms
+===== [M4] 8192 single-thread DCT + parallel entropy (Table 1 blank) =====
+DCT + Quant  :   455.962 ms ( 94.3%)
+Entropy      :    25.081 ms (  5.2%)
+encode total :   483.676 ms
+===== [M5] 8192 multi-core DCT + parallel entropy =====
+DCT + Quant  :    54.084 ms ( 66.9%)
+Entropy      :    24.506 ms ( 30.3%)
+encode total :    80.902 ms
+===== [M6] 8192 multi-core DCT + sequential entropy =====
+DCT + Quant  :    56.153 ms ( 23.1%)
+Entropy      :   184.148 ms ( 75.8%)
+encode total :   243.009 ms
+===== [M7] DCT thread scaling, 8192 =====
+[M7] threads=1
+DCT + Quant  :   450.550 ms ( 70.8%)
+[M7] threads=2
+DCT + Quant  :   226.272 ms ( 54.7%)
+[M7] threads=4
+DCT + Quant  :   113.163 ms ( 37.8%)
+[M7] threads=6
+DCT + Quant  :    78.244 ms ( 29.6%)
+[M7] threads=8
+DCT + Quant  :    66.699 ms ( 25.7%)
+[M7] threads=10
+DCT + Quant  :    57.107 ms ( 22.9%)
+===== [check] =====
+decoded pixels: 4194304, different: 0  ->  IDENTICAL
+decoded pixels: 4194304, different: 0  ->  IDENTICAL
+===== done =====

@@ -1,0 +1,48 @@
+===== [A] 2048 four combinations (10 threads, runs 5) =====
+[A1] CPU DCT + sequential entropy
+DCT + Quant  :    28.139 ms ( 71.3%)
+Entropy      :    11.261 ms ( 28.5%)
+encode total :    39.476 ms
+[A2] CPU DCT + parallel entropy (dynamic)
+DCT + Quant  :    28.485 ms ( 94.4%)
+Entropy      :     1.555 ms (  5.2%)
+encode total :    30.183 ms
+[A3] GPU DCT + sequential entropy
+DCT + Quant  :     1.275 ms ( 10.2%)
+Entropy      :    11.143 ms ( 89.2%)
+encode total :    12.497 ms
+[A4] GPU DCT + parallel entropy (dynamic)
+DCT + Quant  :     1.248 ms ( 40.9%)
+Entropy      :     1.678 ms ( 54.9%)
+encode total :     3.053 ms
+decoded pixels: 4194304, different: 0  ->  IDENTICAL
+decoded pixels: 4194304, different: 0  ->  IDENTICAL
+
+===== [B] 8192 thread scaling (dynamic, runs 3) =====
+[B0] sequential, no restart markers
+Entropy      :   177.882 ms ( 28.7%)
+[B] threads=1
+Entropy      :   180.921 ms ( 28.5%)
+[B] threads=2
+Entropy      :    99.515 ms ( 18.2%)
+[B] threads=4
+Entropy      :    50.467 ms ( 10.2%)
+[B] threads=6
+Entropy      :    35.674 ms (  7.4%)
+[B] threads=8
+Entropy      :    30.202 ms (  6.4%)
+[B] threads=10
+Entropy      :    25.865 ms (  5.5%)
+
+===== [C] 8192 load balance, imbalanced image (10 threads, runs 3) =====
+[C0] sequential, no restart markers
+Entropy      :   270.809 ms ( 34.4%)
+[C1] static
+entropy      : restart interval 1024 blocks (1024 segments), 10 threads, static schedule
+segment size : min 894 / avg 14147 / max 27780 bytes (max/avg 1.96)
+Entropy      :    69.351 ms ( 11.8%)
+[C2] dynamic
+Entropy      :    43.068 ms (  7.7%)
+decoded pixels: 67108864, different: 0  ->  IDENTICAL
+
+===== done =====

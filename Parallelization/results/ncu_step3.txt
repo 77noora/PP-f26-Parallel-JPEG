@@ -1,0 +1,127 @@
+==PROF== Connected to process 932 (C:\pp\jpeg_full\jpeg_cuda_coarse.exe)
+==PROF== Profiling "dct_quant_kernel": 0%....50%....100% - 16 passes
+image        : 2048 x 2048 (65536 blocks), quality 75, runs 1
+entropy      : sequential (no restart markers)
+output       : 553395 bytes (ratio 7.58)
+read PGM     :     3.227 ms
+DCT + Quant  :   329.629 ms ( 96.7%)
+Entropy      :    11.093 ms (  3.3%)
+Header/pack  :     0.158 ms (  0.0%)
+encode total :   340.880 ms
+write JPEG   :     0.502 ms
+
+[CUDA dct_quantize breakdown, avg of 1 calls, warm-up excluded]
+  copy to pinned  (CPU):     0.217 ms
+  H2D             (GPU):     0.175 ms
+  kernel          (GPU):   328.394 ms
+  D2H             (GPU):     0.379 ms
+  copy from pinned(CPU):     0.438 ms
+  total                :   329.603 ms  (transfer + copies 0.4%)
+==PROF== Disconnected from process 932
+[932] jpeg_cuda_coarse.exe@127.0.0.1
+  dct_quant_kernel(const unsigned char *, int, int, int, short *) (8, 256, 1)x(256, 1, 1), Context 1, Stream 7, Device 0, CC 8.6
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         7.28
+    SM Frequency                    Ghz         1.81
+    Elapsed Cycles                cycle      110,462
+    Memory Throughput                 %        78.85
+    DRAM Throughput                   %        58.27
+    Duration                         us        60.86
+    L1/TEX Cache Throughput           %        80.66
+    L2 Cache Throughput               %        20.87
+    SM Active Cycles              cycle   107,368.14
+    Compute (SM) Throughput           %        78.85
+    ----------------------- ----------- ------------
+
+    INF   Compute and Memory are well-balanced: To reduce runtime, both computation and memory traffic must be reduced. 
+          Check both the Compute Workload Analysis and Memory Workload Analysis sections.                               
+
+    Section: Memory Workload Analysis
+    --------------------------------------- ----------- ------------
+    Metric Name                             Metric Unit Metric Value
+    --------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                 0
+    Local Memory Spilling Request Overhead            %            0
+    L2 Sector Promotion Misses                        %            0
+    Shared Memory Spilling Requests                                0
+    Shared Memory Spilling Request Overhead           %            0
+    Memory Throughput                           Gbyte/s       203.77
+    Mem Busy                                          %        54.34
+    Max Bandwidth                                     %        78.85
+    L1/TEX Hit Rate                                   %        27.59
+    L2 Persisting Size                            Kbyte       442.37
+    L2 Compression Success Rate                       %            0
+    L2 Compression Ratio                                           0
+    L2 Compression Input Sectors                 sector            0
+    L2 Hit Rate                                       %        66.71
+    Mem Pipes Busy                                    %        78.85
+    --------------------------------------- ----------- ------------
+
+    Section: Scheduler Statistics
+    ---------------------------- ----------- ------------
+    Metric Name                  Metric Unit Metric Value
+    ---------------------------- ----------- ------------
+    One or More Eligible                   %        63.17
+    Issued Warp Per Scheduler                        0.63
+    No Eligible                            %        36.83
+    Active Warps Per Scheduler          warp         7.50
+    Eligible Warps Per Scheduler        warp         1.94
+    ---------------------------- ----------- ------------
+
+    Section: Warp State Statistics
+    ---------------------------------------- ----------- ------------
+    Metric Name                              Metric Unit Metric Value
+    ---------------------------------------- ----------- ------------
+    Warp Cycles Per Issued Instruction             cycle        11.87
+    Warp Cycles Per Executed Instruction           cycle        11.90
+    Avg. Active Threads Per Warp                                31.99
+    Avg. Not Predicated Off Threads Per Warp                    31.51
+    ---------------------------------------- ----------- ------------
+
+    WRN   The optional metric smsp__pcsamp_sample_count could not be found. Collecting it as an additional metric could 
+          enable the rule to provide more guidance.                                                                     
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   256
+    # Launches                                                     1
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  2,048
+    Registers Per Thread             register/thread              28
+    Shared Memory Configuration Size           Kbyte          102.40
+    Driver Shared Memory Per Block       Kbyte/block            1.02
+    Dynamic Shared Memory Per Block       byte/block               0
+    Static Shared Memory Per Block       Kbyte/block           22.78
+    # SMs                                         SM              28
+    Stack Size                                                 1,024
+    Threads                                   thread         524,288
+    # TPCs                                                        14
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                               18.29
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            8
+    Block Limit Shared Mem                block            4
+    Block Limit Warps                     block            6
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %        66.67
+    Achieved Occupancy                        %        62.84
+    Achieved Active Warps Per SM           warp        30.16
+    ------------------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 33.33%                                                                                    
+          The 8.00 theoretical warps per scheduler this kernel can issue according to its occupancy are below the       
+          hardware maximum of 12. This kernel's theoretical occupancy (66.7%) is limited by the required amount of      
+          shared memory.                                                                                                
+

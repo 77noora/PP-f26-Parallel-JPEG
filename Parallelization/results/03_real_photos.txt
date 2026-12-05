@@ -1,0 +1,84 @@
+
+================ real1.pgm ================
+[1] CPU sequential
+image        : 1512 x 2016 (47628 blocks), quality 75, runs 5
+output       : 253739 bytes (ratio 12.01)
+DCT + Quant  :    17.407 ms ( 73.3%)
+Entropy      :     6.301 ms ( 26.5%)
+encode total :    23.744 ms
+[2] CPU + parallel entropy, static
+entropy      : restart interval 189 blocks (252 segments), 10 threads, static schedule
+segment size : min 202 / avg 1007 / max 2051 bytes (max/avg 2.04)
+Entropy      :     1.097 ms (  5.5%)
+encode total :    19.799 ms
+[3] CPU + parallel entropy, dynamic
+Entropy      :     0.937 ms (  5.0%)
+encode total :    18.666 ms
+[4] GPU DCT + sequential entropy
+DCT + Quant  :     0.884 ms ( 12.3%)
+Entropy      :     6.237 ms ( 87.0%)
+encode total :     7.167 ms
+[5] GPU DCT + parallel entropy, dynamic
+DCT + Quant  :     0.890 ms ( 46.2%)
+Entropy      :     1.001 ms ( 52.0%)
+encode total :     1.926 ms
+[check]
+decoded pixels: 3048192, different: 0  ->  IDENTICAL
+decoded pixels: 3048192, different: 0  ->  IDENTICAL
+decode OK  size=1512x2016  PSNR=41.11 dB
+
+================ real2.pgm ================
+[1] CPU sequential
+image        : 2016 x 1512 (47628 blocks), quality 75, runs 5
+output       : 196623 bytes (ratio 15.50)
+DCT + Quant  :    16.400 ms ( 77.6%)
+Entropy      :     4.682 ms ( 22.1%)
+encode total :    21.146 ms
+[2] CPU + parallel entropy, static
+entropy      : restart interval 252 blocks (189 segments), 10 threads, static schedule
+segment size : min 199 / avg 1040 / max 4693 bytes (max/avg 4.51)
+Entropy      :     1.120 ms (  6.3%)
+encode total :    17.876 ms
+[3] CPU + parallel entropy, dynamic
+Entropy      :     0.792 ms (  4.5%)
+encode total :    17.499 ms
+[4] GPU DCT + sequential entropy
+DCT + Quant  :     0.895 ms ( 15.3%)
+Entropy      :     4.927 ms ( 84.0%)
+encode total :     5.865 ms
+[5] GPU DCT + parallel entropy, dynamic
+DCT + Quant  :     0.905 ms ( 43.6%)
+Entropy      :     1.151 ms ( 55.5%)
+encode total :     2.075 ms
+[check]
+decoded pixels: 3048192, different: 0  ->  IDENTICAL
+decoded pixels: 3048192, different: 0  ->  IDENTICAL
+decode OK  size=2016x1512  PSNR=43.97 dB
+
+================ real3.pgm ================
+[1] CPU sequential
+image        : 2576 x 1932 (77924 blocks), quality 75, runs 5
+output       : 381483 bytes (ratio 13.05)
+DCT + Quant  :    27.604 ms ( 75.2%)
+Entropy      :     9.036 ms ( 24.6%)
+encode total :    36.687 ms
+[2] CPU + parallel entropy, static
+entropy      : restart interval 322 blocks (242 segments), 10 threads, static schedule
+segment size : min 274 / avg 1576 / max 5695 bytes (max/avg 3.61)
+Entropy      :     2.442 ms (  8.0%)
+encode total :    30.704 ms
+[3] CPU + parallel entropy, dynamic
+Entropy      :     1.326 ms (  4.3%)
+encode total :    30.979 ms
+[4] GPU DCT + sequential entropy
+DCT + Quant  :     1.417 ms ( 13.0%)
+Entropy      :     9.427 ms ( 86.5%)
+encode total :    10.895 ms
+[5] GPU DCT + parallel entropy, dynamic
+DCT + Quant  :     1.449 ms ( 52.7%)
+Entropy      :     1.263 ms ( 45.9%)
+encode total :     2.750 ms
+[check]
+decoded pixels: 4976832, different: 0  ->  IDENTICAL
+decoded pixels: 4976832, different: 0  ->  IDENTICAL
+decode OK  size=2576x1932  PSNR=42.33 dB
