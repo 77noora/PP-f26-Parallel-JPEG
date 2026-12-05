@@ -1,0 +1,4 @@
+decode OK  size=2048x2048  PSNR=39.51 dB
+outputs/ours_real2048_q70.jpg 332856 bytes
+decode OK  size=2048x2048  PSNR=39.51 dB
+outputs/gpujpeg_real2048_q70.jpg 357275 bytes

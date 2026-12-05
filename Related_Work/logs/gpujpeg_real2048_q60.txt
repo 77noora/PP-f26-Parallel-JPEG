@@ -1,0 +1,156 @@
+CUDA driver version:   13.3
+CUDA runtime version:  12.8
+Using Device #0:       NVIDIA GeForce RTX 3060 (c.c. 8.6)
+[GPUJPEG] [Verbose] Auto-adjusting restart interval to 8 for better performance.
+
+Allocation Info:
+    Segment Count:            8192
+    Allocated Data Size:      2048x2048
+    Raw Buffer Size:          4.0 MiB
+    Preprocessor Buffer Size: 4.0 MiB
+    DCT Buffer Size:          8.0 MiB
+    Compressed Buffer Size:   32.0 MiB
+    Huffman Temp buffer Size: 32.0 MiB
+    Structures Size:          384.1 KiB
+    Total GPU Memory Size:    80.4 MiB
+
+ -(Re)initialization:    3.3779 ms
+ -Copy To Device:        0.2327 ms
+ -Preprocessing:         0.0530 ms
+ -DCT & Quantization:    0.1331 ms
+ -Huffman Encoder:       0.1546 ms
+ -Copy From Device:      0.0796 ms
+ -Stream Formatter:      0.1352 ms
+Encode Image GPU:        0.3467 ms (only in-GPU processing)
+Encode Image Bare:       5.0466 ms (without copy to/from GPU memory)
+Encode Image:            5.3589 ms
+Compressed Size:        297,552 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0012 ms
+ -Copy To Device:        0.1737 ms
+ -Preprocessing:         0.0513 ms
+ -DCT & Quantization:    0.0420 ms
+ -Huffman Encoder:       0.2321 ms
+ -Copy From Device:      0.1128 ms
+ -Stream Formatter:      0.1270 ms
+Encode Image GPU:        0.3602 ms (only in-GPU processing)
+Encode Image Bare:       0.4786 ms (without copy to/from GPU memory)
+Encode Image:            0.7651 ms
+Compressed Size:        297,552 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        0.1902 ms
+ -Preprocessing:         0.0531 ms
+ -DCT & Quantization:    0.0420 ms
+ -Huffman Encoder:       0.2050 ms
+ -Copy From Device:      0.0725 ms
+ -Stream Formatter:      0.0828 ms
+Encode Image GPU:        0.3068 ms (only in-GPU processing)
+Encode Image Bare:       0.4303 ms (without copy to/from GPU memory)
+Encode Image:            0.6931 ms
+Compressed Size:        297,552 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        0.1736 ms
+ -Preprocessing:         0.0530 ms
+ -DCT & Quantization:    0.0420 ms
+ -Huffman Encoder:       0.1885 ms
+ -Copy From Device:      0.0740 ms
+ -Stream Formatter:      0.0821 ms
+Encode Image GPU:        0.2892 ms (only in-GPU processing)
+Encode Image Bare:       0.3825 ms (without copy to/from GPU memory)
+Encode Image:            0.6301 ms
+Compressed Size:        297,552 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        0.1990 ms
+ -Preprocessing:         0.0523 ms
+ -DCT & Quantization:    0.0430 ms
+ -Huffman Encoder:       0.1966 ms
+ -Copy From Device:      0.0673 ms
+ -Stream Formatter:      0.0796 ms
+Encode Image GPU:        0.3005 ms (only in-GPU processing)
+Encode Image Bare:       0.3917 ms (without copy to/from GPU memory)
+Encode Image:            0.6580 ms
+Compressed Size:        297,552 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        0.1764 ms
+ -Preprocessing:         0.0537 ms
+ -DCT & Quantization:    0.0420 ms
+ -Huffman Encoder:       0.1660 ms
+ -Copy From Device:      0.0505 ms
+ -Stream Formatter:      0.0578 ms
+Encode Image GPU:        0.2697 ms (only in-GPU processing)
+Encode Image Bare:       0.3381 ms (without copy to/from GPU memory)
+Encode Image:            0.5651 ms
+Compressed Size:        297,552 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        0.1740 ms
+ -Preprocessing:         0.0488 ms
+ -DCT & Quantization:    0.0420 ms
+ -Huffman Encoder:       0.1616 ms
+ -Copy From Device:      0.0501 ms
+ -Stream Formatter:      0.0530 ms
+Encode Image GPU:        0.2581 ms (only in-GPU processing)
+Encode Image Bare:       0.3240 ms (without copy to/from GPU memory)
+Encode Image:            0.5481 ms
+Compressed Size:        297,552 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        0.1737 ms
+ -Preprocessing:         0.0486 ms
+ -DCT & Quantization:    0.0420 ms
+ -Huffman Encoder:       0.1635 ms
+ -Copy From Device:      0.0505 ms
+ -Stream Formatter:      0.0554 ms
+Encode Image GPU:        0.2611 ms (only in-GPU processing)
+Encode Image Bare:       0.3277 ms (without copy to/from GPU memory)
+Encode Image:            0.5519 ms
+Compressed Size:        297,552 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        0.1738 ms
+ -Preprocessing:         0.0489 ms
+ -DCT & Quantization:    0.0420 ms
+ -Huffman Encoder:       0.1609 ms
+ -Copy From Device:      0.0503 ms
+ -Stream Formatter:      0.0547 ms
+Encode Image GPU:        0.2586 ms (only in-GPU processing)
+Encode Image Bare:       0.3238 ms (without copy to/from GPU memory)
+Encode Image:            0.5479 ms
+Compressed Size:        297,552 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        0.1737 ms
+ -Preprocessing:         0.0507 ms
+ -DCT & Quantization:    0.0420 ms
+ -Huffman Encoder:       0.1797 ms
+ -Copy From Device:      0.0516 ms
+ -Stream Formatter:      0.0555 ms
+Encode Image GPU:        0.2781 ms (only in-GPU processing)
+Encode Image Bare:       0.3435 ms (without copy to/from GPU memory)
+Encode Image:            0.5689 ms
+Compressed Size:        297,552 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+
+Avg Encode Duration:     1.0887 ms
+Avg w/o 1st Iter:        0.6142 ms
+
+GPUJPEG rev 4bc73e1 built Nov 23 2026 16:29:09 
+
+Encoding Image [inputs/real2048.pgm]: 2048x2048 u8 YCbCr BT.601 256 Levels (YCbCr JPEG)
+Load Image:               13.00 ms
+
+Iteration #1:
+
+Iteration #2:
+
+Iteration #3:
+
+Iteration #4:
+
+Iteration #5:
+
+Iteration #6:
+
+Iteration #7:
+
+Iteration #8:
+
+Iteration #9:
+
+Iteration #10:
+Save Image:              2.8951 ms
+Image Name:          outputs/gpujpeg_real2048_q60.jpg

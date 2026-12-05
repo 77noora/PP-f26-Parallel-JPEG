@@ -1,0 +1,42 @@
+                          u8 (grayscale)          420-u8-p0p1p2 (planar 4:2:0)
+                          422-u8-p1020 (eg. UYVY) 422-u8-p0p1p2 (planar 4:2:2)
+                          444-u8-p012 (eg. RGB)   444-u8-p0p1p2 (planar 4:4:4)
+                          4444-u8-p0123 (RGBA)
+GPUJPEG rev 4bc73e1 built Nov 23 2026 16:29:09 
+gpujpegtool [options] input.rgb output.jpg [input2.rgb output2.jpg ...]
+   -h, --help             print help
+   -H, --fullhelp         print all options
+   -v, --verbose          verbose output (multiply to increase verbosity - max 3) 
+   -D, --device           set cuda device id (default 0)
+   -L, --device-list      list cuda devices
+
+   -s, --size             set input image size in pixels, e.g. 1920x1080
+   -f, --pixel-format     set input/output image pixel format, one of the
+                          following (example in parenthesis):
+
+   -c, --colorspace       set input/output image colorspace, e.g. rgb, ycbcr-jpeg (full
+                          range BT.601), ycbcr-bt601 (limited 601), ycbcr-bt709 (limited)
+
+   -q, --quality          set JPEG encoder quality level 0-100 (default 75)
+   -r, --restart          set JPEG encoder restart interval (default 8)
+   -S, --subsampled[=<s>] set JPEG encoder chroma subsampling in J:a:b[:A] format (default 4:2:0)
+   -i  --interleaved      set JPEG encoder to use interleaved stream
+   -g  --segment-info     set JPEG encoder to use segment info in stream
+                          for fast decoding
+
+   -e, --encode           perform JPEG encoding
+   -d, --decode           perform JPEG decoding
+   -C, --convert          convert input image to output image (change
+                          color space and/or sampling factor)
+   -R, --component-range  show samples range for each component in image
+
+   -n  --iterate          perform encoding/decoding in specified number of
+                          iterations for each image
+   -o  --use-opengl       use an OpenGL texture as input/output
+   -I  --info             print JPEG file info
+   -a  --alpha            encode/decode alpha channel (otherwise stripped)
+   -N  --native           create native JPEG (Adobe RGB for RGB, SPIFF for Y709;
+                                              may be incompatible with some decoders;
+                                              works also for decoding)
+   -V  --version          print GPUJPEG version
+recognized raw input/output file extensions: rgb, yuv, pnm... (use`gpujpegtool exts` for the full list)

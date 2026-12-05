@@ -1,0 +1,155 @@
+CUDA driver version:   13.3
+CUDA runtime version:  12.8
+Using Device #0:       NVIDIA GeForce RTX 3060 (c.c. 8.6)
+
+Allocation Info:
+    Segment Count:            8192
+    Allocated Data Size:      2048x2048
+    Raw Buffer Size:          4.0 MiB
+    Preprocessor Buffer Size: 4.0 MiB
+    DCT Buffer Size:          8.0 MiB
+    Compressed Buffer Size:   32.0 MiB
+    Huffman Temp buffer Size: 32.0 MiB
+    Structures Size:          384.1 KiB
+    Total GPU Memory Size:    80.4 MiB
+
+ -(Re)initialization:    4.2500 ms
+ -Copy To Device:        0.2531 ms
+ -Preprocessing:         0.0498 ms
+ -DCT & Quantization:    0.0870 ms
+ -Huffman Encoder:       0.1688 ms
+ -Copy From Device:      0.0657 ms
+ -Stream Formatter:      0.2297 ms
+Encode Image GPU:        0.3138 ms (only in-GPU processing)
+Encode Image Bare:       5.8081 ms (without copy to/from GPU memory)
+Encode Image:            6.1269 ms
+Compressed Size:        575,521 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0010 ms
+ -Copy To Device:        0.1785 ms
+ -Preprocessing:         0.0543 ms
+ -DCT & Quantization:    0.0420 ms
+ -Huffman Encoder:       0.1665 ms
+ -Copy From Device:      0.0644 ms
+ -Stream Formatter:      0.0740 ms
+Encode Image GPU:        0.2731 ms (only in-GPU processing)
+Encode Image Bare:       0.3971 ms (without copy to/from GPU memory)
+Encode Image:            0.6399 ms
+Compressed Size:        575,521 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        0.1727 ms
+ -Preprocessing:         0.0524 ms
+ -DCT & Quantization:    0.0420 ms
+ -Huffman Encoder:       0.1830 ms
+ -Copy From Device:      0.0775 ms
+ -Stream Formatter:      0.0501 ms
+Encode Image GPU:        0.2823 ms (only in-GPU processing)
+Encode Image Bare:       0.3506 ms (without copy to/from GPU memory)
+Encode Image:            0.6008 ms
+Compressed Size:        575,521 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        0.1886 ms
+ -Preprocessing:         0.0573 ms
+ -DCT & Quantization:    0.0430 ms
+ -Huffman Encoder:       0.1769 ms
+ -Copy From Device:      0.0755 ms
+ -Stream Formatter:      0.0581 ms
+Encode Image GPU:        0.2842 ms (only in-GPU processing)
+Encode Image Bare:       0.3579 ms (without copy to/from GPU memory)
+Encode Image:            0.6220 ms
+Compressed Size:        575,521 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        0.1784 ms
+ -Preprocessing:         0.0554 ms
+ -DCT & Quantization:    0.0430 ms
+ -Huffman Encoder:       0.2000 ms
+ -Copy From Device:      0.0780 ms
+ -Stream Formatter:      0.0489 ms
+Encode Image GPU:        0.3151 ms (only in-GPU processing)
+Encode Image Bare:       0.3828 ms (without copy to/from GPU memory)
+Encode Image:            0.6392 ms
+Compressed Size:        575,521 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0010 ms
+ -Copy To Device:        0.1756 ms
+ -Preprocessing:         0.0551 ms
+ -DCT & Quantization:    0.0430 ms
+ -Huffman Encoder:       0.1697 ms
+ -Copy From Device:      0.0641 ms
+ -Stream Formatter:      0.0661 ms
+Encode Image GPU:        0.2748 ms (only in-GPU processing)
+Encode Image Bare:       0.3583 ms (without copy to/from GPU memory)
+Encode Image:            0.5980 ms
+Compressed Size:        575,521 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0010 ms
+ -Copy To Device:        0.1730 ms
+ -Preprocessing:         0.0546 ms
+ -DCT & Quantization:    0.0420 ms
+ -Huffman Encoder:       0.1821 ms
+ -Copy From Device:      0.0802 ms
+ -Stream Formatter:      0.0497 ms
+Encode Image GPU:        0.2846 ms (only in-GPU processing)
+Encode Image Bare:       0.3517 ms (without copy to/from GPU memory)
+Encode Image:            0.6049 ms
+Compressed Size:        575,521 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        0.1748 ms
+ -Preprocessing:         0.0498 ms
+ -DCT & Quantization:    0.0420 ms
+ -Huffman Encoder:       0.1788 ms
+ -Copy From Device:      0.0765 ms
+ -Stream Formatter:      0.0496 ms
+Encode Image GPU:        0.2753 ms (only in-GPU processing)
+Encode Image Bare:       0.3426 ms (without copy to/from GPU memory)
+Encode Image:            0.5939 ms
+Compressed Size:        575,521 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0010 ms
+ -Copy To Device:        0.1747 ms
+ -Preprocessing:         0.0576 ms
+ -DCT & Quantization:    0.0522 ms
+ -Huffman Encoder:       0.1870 ms
+ -Copy From Device:      0.0698 ms
+ -Stream Formatter:      0.0620 ms
+Encode Image GPU:        0.3090 ms (only in-GPU processing)
+Encode Image Bare:       0.3844 ms (without copy to/from GPU memory)
+Encode Image:            0.6289 ms
+Compressed Size:        575,521 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        0.1751 ms
+ -Preprocessing:         0.0565 ms
+ -DCT & Quantization:    0.0430 ms
+ -Huffman Encoder:       0.1828 ms
+ -Copy From Device:      0.0747 ms
+ -Stream Formatter:      0.0533 ms
+Encode Image GPU:        0.2914 ms (only in-GPU processing)
+Encode Image Bare:       0.3592 ms (without copy to/from GPU memory)
+Encode Image:            0.6089 ms
+Compressed Size:        575,521 bytes 2048x2048 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+
+Avg Encode Duration:     1.1663 ms
+Avg w/o 1st Iter:        0.6152 ms
+
+GPUJPEG rev 4bc73e1 built Nov 23 2026 16:29:09 
+
+Encoding Image [inputs/synthetic2048.pgm]: 2048x2048 u8 YCbCr BT.601 256 Levels (YCbCr JPEG)
+Load Image:               12.63 ms
+
+Iteration #1:
+
+Iteration #2:
+
+Iteration #3:
+
+Iteration #4:
+
+Iteration #5:
+
+Iteration #6:
+
+Iteration #7:
+
+Iteration #8:
+
+Iteration #9:
+
+Iteration #10:
+Save Image:              3.4409 ms
+Image Name:          outputs/gpujpeg_synthetic2048_q75.jpg

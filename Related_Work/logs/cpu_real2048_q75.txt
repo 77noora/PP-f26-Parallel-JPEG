@@ -1,0 +1,9 @@
+image        : 2048 x 2048 (65536 blocks), quality 75, runs 10
+entropy      : sequential (no restart markers)
+output       : 369328 bytes (ratio 11.36)
+read PGM     :    11.632 ms
+DCT + Quant  :    32.848 ms ( 76.5%)
+Entropy      :    10.057 ms ( 23.4%)
+Header/pack  :     0.050 ms (  0.1%)
+encode total :    42.955 ms
+write JPEG   :     3.992 ms

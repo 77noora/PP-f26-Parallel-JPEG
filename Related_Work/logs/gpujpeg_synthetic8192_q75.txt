@@ -1,0 +1,155 @@
+CUDA driver version:   13.3
+CUDA runtime version:  12.8
+Using Device #0:       NVIDIA GeForce RTX 3060 (c.c. 8.6)
+
+Allocation Info:
+    Segment Count:            131072
+    Allocated Data Size:      8192x8192
+    Raw Buffer Size:          64.0 MiB
+    Preprocessor Buffer Size: 64.0 MiB
+    DCT Buffer Size:          128.0 MiB
+    Compressed Buffer Size:   512.0 MiB
+    Huffman Temp buffer Size: 512.0 MiB
+    Structures Size:          6144.1 KiB
+    Total GPU Memory Size:    1286.0 MiB
+
+ -(Re)initialization:   20.0360 ms
+ -Copy To Device:        3.7660 ms
+ -Preprocessing:         0.5324 ms
+ -DCT & Quantization:    0.6994 ms
+ -Huffman Encoder:       2.0676 ms
+ -Copy From Device:      0.8504 ms
+ -Stream Formatter:      3.9333 ms
+Encode Image GPU:        3.3085 ms (only in-GPU processing)
+Encode Image Bare:      45.2236 ms (without copy to/from GPU memory)
+Encode Image:           49.8400 ms
+Compressed Size:      9,195,849 bytes 8192x8192 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0010 ms
+ -Copy To Device:        2.7401 ms
+ -Preprocessing:         0.5120 ms
+ -DCT & Quantization:    0.6134 ms
+ -Huffman Encoder:       2.1077 ms
+ -Copy From Device:      0.7520 ms
+ -Stream Formatter:      1.6217 ms
+Encode Image GPU:        3.2414 ms (only in-GPU processing)
+Encode Image Bare:       4.8471 ms (without copy to/from GPU memory)
+Encode Image:            8.3392 ms
+Compressed Size:      9,195,849 bytes 8192x8192 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0010 ms
+ -Copy To Device:        2.7140 ms
+ -Preprocessing:         0.4362 ms
+ -DCT & Quantization:    1.3220 ms
+ -Huffman Encoder:       2.0632 ms
+ -Copy From Device:      0.7238 ms
+ -Stream Formatter:      1.2813 ms
+Encode Image GPU:        3.8261 ms (only in-GPU processing)
+Encode Image Bare:       5.1053 ms (without copy to/from GPU memory)
+Encode Image:            8.5430 ms
+Compressed Size:      9,195,849 bytes 8192x8192 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        2.7435 ms
+ -Preprocessing:         0.4514 ms
+ -DCT & Quantization:    0.6134 ms
+ -Huffman Encoder:       2.0728 ms
+ -Copy From Device:      0.6740 ms
+ -Stream Formatter:      1.2842 ms
+Encode Image GPU:        3.1445 ms (only in-GPU processing)
+Encode Image Bare:       4.4105 ms (without copy to/from GPU memory)
+Encode Image:            7.8280 ms
+Compressed Size:      9,195,849 bytes 8192x8192 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0010 ms
+ -Copy To Device:        2.7194 ms
+ -Preprocessing:         0.4403 ms
+ -DCT & Quantization:    0.6144 ms
+ -Huffman Encoder:       3.4366 ms
+ -Copy From Device:      0.7307 ms
+ -Stream Formatter:      1.3777 ms
+Encode Image GPU:        4.5019 ms (only in-GPU processing)
+Encode Image Bare:       5.8659 ms (without copy to/from GPU memory)
+Encode Image:            9.3160 ms
+Compressed Size:      9,195,849 bytes 8192x8192 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0010 ms
+ -Copy To Device:        2.7925 ms
+ -Preprocessing:         0.4718 ms
+ -DCT & Quantization:    0.6134 ms
+ -Huffman Encoder:       2.2236 ms
+ -Copy From Device:      0.7897 ms
+ -Stream Formatter:      1.4927 ms
+Encode Image GPU:        3.3244 ms (only in-GPU processing)
+Encode Image Bare:       4.9709 ms (without copy to/from GPU memory)
+Encode Image:            8.5530 ms
+Compressed Size:      9,195,849 bytes 8192x8192 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0010 ms
+ -Copy To Device:        2.8454 ms
+ -Preprocessing:         0.6040 ms
+ -DCT & Quantization:    0.9523 ms
+ -Huffman Encoder:       2.0914 ms
+ -Copy From Device:      0.6587 ms
+ -Stream Formatter:      1.2847 ms
+Encode Image GPU:        3.6610 ms (only in-GPU processing)
+Encode Image Bare:       4.9449 ms (without copy to/from GPU memory)
+Encode Image:            8.4491 ms
+Compressed Size:      9,195,849 bytes 8192x8192 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        2.7252 ms
+ -Preprocessing:         0.4645 ms
+ -DCT & Quantization:    0.6134 ms
+ -Huffman Encoder:       2.0597 ms
+ -Copy From Device:      0.6571 ms
+ -Stream Formatter:      1.2019 ms
+Encode Image GPU:        3.1446 ms (only in-GPU processing)
+Encode Image Bare:       4.3296 ms (without copy to/from GPU memory)
+Encode Image:            7.7119 ms
+Compressed Size:      9,195,849 bytes 8192x8192 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        2.7464 ms
+ -Preprocessing:         1.0604 ms
+ -DCT & Quantization:    0.6164 ms
+ -Huffman Encoder:       2.0741 ms
+ -Copy From Device:      0.6735 ms
+ -Stream Formatter:      1.2649 ms
+Encode Image GPU:        3.7567 ms (only in-GPU processing)
+Encode Image Bare:       4.9791 ms (without copy to/from GPU memory)
+Encode Image:            8.3990 ms
+Compressed Size:      9,195,849 bytes 8192x8192 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+ -(Re)initialization:    0.0000 ms
+ -Copy To Device:        2.7713 ms
+ -Preprocessing:         0.4667 ms
+ -DCT & Quantization:    0.6134 ms
+ -Huffman Encoder:       2.0649 ms
+ -Copy From Device:      0.6584 ms
+ -Stream Formatter:      1.1784 ms
+Encode Image GPU:        3.1500 ms (only in-GPU processing)
+Encode Image Bare:       4.3122 ms (without copy to/from GPU memory)
+Encode Image:            7.7419 ms
+Compressed Size:      9,195,849 bytes 8192x8192 YCbCr BT.601 256 Levels (YCbCr JPEG) 4:0:0
+
+Avg Encode Duration:    12.4721 ms
+Avg w/o 1st Iter:        8.3201 ms
+
+GPUJPEG rev 4bc73e1 built Nov 23 2026 16:29:09 
+
+Encoding Image [inputs/synthetic8192.pgm]: 8192x8192 u8 YCbCr BT.601 256 Levels (YCbCr JPEG)
+Load Image:              177.25 ms
+
+Iteration #1:
+
+Iteration #2:
+
+Iteration #3:
+
+Iteration #4:
+
+Iteration #5:
+
+Iteration #6:
+
+Iteration #7:
+
+Iteration #8:
+
+Iteration #9:
+
+Iteration #10:
+Save Image:             37.3089 ms
+Image Name:          outputs/gpujpeg_synthetic8192_q75.jpg

@@ -1,0 +1,6 @@
+decode OK  size=8192x8192  PSNR=34.06 dB
+outputs/cpu_synthetic8192_q75.jpg 8842428 bytes
+decode OK  size=8192x8192  PSNR=34.06 dB
+outputs/ours_synthetic8192_q75.jpg 8843731 bytes
+decode OK  size=8192x8192  PSNR=34.06 dB
+outputs/gpujpeg_synthetic8192_q75.jpg 9195849 bytes

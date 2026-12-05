@@ -1,0 +1,18 @@
+image        : 8192 x 8192 (1048576 blocks), quality 75, runs 10
+entropy      : restart interval 1024 blocks (1024 segments), 10 threads, dynamic schedule
+segment size : min 8481 / avg 8634 / max 8767 bytes (max/avg 1.02)
+output       : 8843731 bytes (ratio 7.59)
+read PGM     :   174.995 ms
+DCT + Quant  :    21.075 ms ( 38.6%)
+Entropy      :    32.032 ms ( 58.6%)
+Header/pack  :     1.520 ms (  2.8%)
+encode total :    54.627 ms
+write JPEG   :    37.389 ms
+
+[CUDA dct_quantize breakdown, avg of 10 calls, warm-up excluded]
+  copy to pinned  (CPU):     4.377 ms
+  H2D             (GPU):     2.740 ms
+  kernel          (GPU):     1.166 ms
+  D2H             (GPU):     5.160 ms
+  copy from pinned(CPU):     7.496 ms
+  total                :    20.939 ms  (transfer + copies 94.4%)
