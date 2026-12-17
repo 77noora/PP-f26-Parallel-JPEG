@@ -32,6 +32,28 @@ NYCU Parallel Programming (2026 Fall) Final Project
 | `jpeg_encoder/gen_imbalanced.py`、`make_pgm.py`、`*.bat`、`Makefile` | 仲音綺 |
 | `kernel_experiments/` | 仲音綺 |
 
+## CPU 序列編碼器（林均豪）
+
+整個專題的正確性與效能基準。從零實作 8-bit 灰階 Baseline JPEG 編碼器（C++17），不依賴任何外部函式庫；平行化版本都是在這份程式上修改，並以它的輸出作為比對標準。
+
+| 階段 | 位置 | 內容 |
+|---|---|---|
+| 讀檔 | `main.cpp`：`read_pgm` | 讀取 PGM（P5、maxval 255） |
+| 量化表 | `dct_quant.cpp`：`build_quant_table` | T.81 Annex K 標準亮度表，依 IJG 公式由 quality（1–100）縮放 |
+| DCT＋量化 | `dct_quant.cpp`：`dct_quantize` | 邊緣像素複製補齊到 8 的倍數 → 減 128 → 浮點可分離 8×8 DCT → 除以量化值並四捨五入 |
+| Entropy | `entropy.cpp`：`entropy_encode` | Zigzag → DC 差分 → AC Run-Length → 標準 Huffman 表編碼，含 byte stuffing |
+| 寫檔 | `entropy.cpp`：`build_jpeg_file` | 組出 SOI、APP0（JFIF）、DQT、SOF0、DHT、SOS、EOI 等標記與檔頭 |
+| 計時 | `main.cpp` | 各階段分別計時，輸出所占比例 |
+
+另外定義了 CPU 與 GPU 共用的介面（`jpeg.h`）：係數的資料格式、block 順序與 `dct_quantize` 的函式簽名。CUDA 版只要提供相同簽名的函式，`main.cpp` 與 `entropy.cpp` 不需修改。
+
+`verify.py` 提供格式轉換（`topgm`）、以標準解碼器解碼並計算 PSNR（`check`），以及比對 CPU／GPU 量化係數（`diff`）。
+
+驗證結果：
+
+- Pillow（libjpeg）可正常解碼，包含寬高非 8 倍數的影像（637×451、5×3）與 quality 1／50／75／100
+- 與 libjpeg 同 quality 相比，量化表相同，PSNR 相差 0.01 dB 以內，檔案大小相差 1% 以內
+
 ## 環境
 
 報告中的數據在以下環境量測：
